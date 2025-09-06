@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "713384698172",
+    "project_id": "to-do-today-80c15",
+    "storage_bucket": "to-do-today-80c15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713384698172:android:b8af98437edca831807e39",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "713384698172-f2pjonernp7g2nrn2nlocmb2vou6ln8g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuswQr6MtN-oHWYPo0RyjK7NpzoHtT8Bw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "713384698172-f2pjonernp7g2nrn2nlocmb2vou6ln8g.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "713384698172-mbsks6aoqf8gntcv8vq05hira8ug5r4g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dailyToDo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
